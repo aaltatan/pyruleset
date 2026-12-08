@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyruleset/
 repo_url: https://github.com/aaltatan/pyruleset
 repo_name: aaltatan/pyruleset
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-only
+copyright: MIT
 
 theme:
   name: material

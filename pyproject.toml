@@ -1,12 +1,12 @@
 [project]
 name = "pyruleset"
-version = "0.2.1"
+version = "0.2.2"
 description = "Conditional values: pick a value by the first matching condition, composable with | and definable as JSON."
 readme = "README.md"
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }
 ]
-license = "GPL-3.0-only"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "pyvocabulary>=0.1.3",

@@ -446,4 +446,4 @@ uvx pyright src
 
 ## License
 
-GPL-3.0-only.
+MIT. See [LICENSE](LICENSE).
