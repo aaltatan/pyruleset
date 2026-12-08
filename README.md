@@ -1,5 +1,7 @@
 # pyruleset
 
+![pyruleset banner](https://raw.githubusercontent.com/aaltatan/pyruleset/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/pyruleset/>**
 
 Conditional values that compose with `|` and can be defined as JSON: the first branch whose
