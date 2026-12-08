@@ -1,3 +1,7 @@
+---
+title: Decision tables and first-match rules in Python, as JSON
+---
+
 # pyruleset
 
 **Conditional values: the first branch whose condition matches decides.**
